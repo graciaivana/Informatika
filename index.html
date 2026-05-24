@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gracia Portfolio</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body{
+      background: linear-gradient(to bottom, #fffaf5, #f4e7dc);
+      color: #5e5148;
+    }
+
+    /* HEADER */
+    header{
+      height: 100vh;
+      background: linear-gradient(
+        135deg,
+        #fdf6f0,
+        #f3dfcf,
+        #ead3c2
+      );
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1{
+      font-size: 60px;
+      color: #5c4638;
+      margin-bottom: 10px;
+    }
+
+    .hero p{
+      font-size: 20px;
+      color: #7d6759;
+      margin-bottom: 25px;
+    }
+
+    .hero button{
+      padding: 14px 30px;
+      border: none;
+      border-radius: 30px;
+      background: #b8927f;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover{
+      background: #a67d69;
+      transform: scale(1.05);
+    }
+
+    /* NAVBAR */
+    nav{
+      position: sticky;
+      top: 0;
+      background: rgba(255,255,255,0.7);
+      backdrop-filter: blur(10px);
+      padding: 15px;
+      text-align: center;
+      z-index: 1000;
+    }
+
+    nav a{
+      text-decoration: none;
+      margin: 0 18px;
+      color: #6b574a;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover{
+      color: #b8927f;
+    }
+
+    /* SECTION */
+    section{
+      padding: 80px 10%;
+    }
+
+    .title{
+      text-align: center;
+      font-size: 38px;
+      margin-bottom: 40px;
+      color: #5c4638;
+    }
+
+    /* CARD */
+    .card{
+      background: rgba(255,255,255,0.7);
+      backdrop-filter: blur(10px);
+      border-radius: 25px;
+      padding: 30px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    }
+
+    /* ABOUT */
+    .about-container{
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .about-container img{
+      width: 280px;
+      border-radius: 25px;
+      object-fit: cover;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .about-text{
+      flex: 1;
+    }
+
+    .about-text p{
+      margin-bottom: 12px;
+      line-height: 1.8;
+    }
+
+    /* PROJECTS */
+    .project-grid{
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+      gap: 30px;
+    }
+
+    .project-card{
+      background: white;
+      border-radius: 25px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .project-card:hover{
+      transform: translateY(-8px);
+    }
+
+    .project-card img{
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .project-content{
+      padding: 20px;
+    }
+
+    .project-content h3{
+      margin-bottom: 10px;
+      color: #6d5648;
+    }
+
+    /* CERTIFICATES */
+    .certificate-grid{
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 25px;
+    }
+
+    .certificate-card{
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .certificate-card:hover{
+      transform: scale(1.03);
+    }
+
+    .certificate-card img{
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .certificate-card p{
+      padding: 15px;
+      font-weight: 500;
+      color: #6d5648;
+    }
+
+    /* SOCIAL */
+    .socials{
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .socials a{
+      text-decoration: none;
+      padding: 15px 28px;
+      border-radius: 40px;
+      background: linear-gradient(to right, #d8b9a8, #b8927f);
+      color: white;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .socials a:hover{
+      transform: translateY(-5px);
+    }
+
+    /* FOOTER */
+    footer{
+      text-align: center;
+      padding: 25px;
+      background: #ead3c2;
+      margin-top: 50px;
+      color: #6b574a;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size: 42px;
+      }
+
+      .about-container{
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <div class="hero">
+      <h1>Gracia Portfolio</h1>
+      <p>Aspiring Web Developer | Learning Front-End Devlopment</p>
+      <a href="#about">
+        <button>Explore More</button>
+      </a>
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#social">Social Media</a>
+  </nav>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2 class="title">About Me</h2>
+
+    <div class="card about-container">
+
+      <img src="img/ftoftofto.jpeg" alt="Profile">
+
+      <div class="about-text">
+        <p><strong>Hi!</strong> 
+        <br>
+
+        <p>  
+  Perkenalkan, saya Gracia Ivana Mercy Fransina Kalahatu! Saat ini saya berusia 16 tahun.
+  Saya berasal dari Kota Bogor. Saya merupakan peserta didik di SMK Wikrama Bogor jurusan
+  PPLG (Pengembangan Perangkat Lunak dan Gim)
+  Saya merupakan siswi yang memiliki minat besar dalam bidang web development 
+  dan teknologi digital. Saya tertarik untuk mempelajari bagaimana sebuah 
+  website dibuat dengan tampilan yang menarik, modern, dan nyaman digunakan. 
+  Saya juga senang mengembangkan kemampuan coding serta mengeksplor berbagai 
+  hal kreatif dalam dunia desain dan teknologi. Selain itu, saya memiliki 
+  ketertarikan dan bakat dalam bernyanyi, karena bernyanyi menjadi 
+  salah satu cara bagi saya untuk mengekspresikan kreativitas dan rasa percaya diri. 
+  Dengan semangat belajar dan kreativitas yang saya miliki, saya ingin terus 
+  berkembang menjadi pribadi yang lebih baik di bidang teknologi maupun seni.
+
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2 class="title">My Projects</h2>
+
+    <div class="project-grid">
+
+      <div class="project-card">
+        <img src="img/lingkarwarga.jpeg">
+
+        <div class="project-content">
+          <h3>LingkarWarga</h3>
+          <p>
+            LingkarWarga adalah website layanan masyarakat yang dibuat untuk mempermudah
+            penyampaian informasi, pengaduan, dan komunikasi antara warga dengan lingkungan sekitar
+            secara lebih cepat dan efisien.
+          </p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="img/prsnlwb.png">
+
+        <div class="project-content">
+          <h3>Personal Web</h3>
+          <p>
+            Personal Web adalah website sederhana yang saya buat untuk menampilkan
+            biodata, kemampuan, dan informasi pribadi secara singkat dan menarik.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates">
+    <h2 class="title">Certificates</h2>
+
+    <div class="certificate-grid">
+
+      <div class="certificate-card">
+        <img src="img/FrontEndWebPemula.png">
+        <p>Dicoding - Membuat Front-End Web</p>
+      </div>
+
+      <div class="certificate-card">
+        <img src="img/DasarPemrogramanJavaScript.png">
+        <p>Dicoding - Dasar Pemrograman Javascript</p>
+      </div>
+
+      <div class="certificate-card">
+        <img src="img/BackEndPemuladenganJavaScript.png">
+        <p>Dicoding - Back-End Pemula dengan JavaScript</p>
+      </div>
+
+      <div class="certificate-card">
+        <img src="img/code..org.jpg">
+        <p>Code.org</p>
+      </div>
+
+      <div class="certificate-card">
+        <img src="img/k3.png">
+        <p>Keselamatan dan Kesehatan Kerja</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SOCIAL -->
+  <section id="social">
+    <h2 class="title">Social Media</h2>
+
+    <div class="socials">
+      <a href="mailto:graciaivanamercyfransinakalahatu@smkwikrama.sch.id">📧 Email</a>
+      <a href="https://linkedin.com/in/gracia-ivana-mercy-fransina" target="_blank">💼 LinkedIn</a>
+      <a href="https://www.instagram.com/ggraciaivana" target="_blank">📸 Instagram</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Gracia Portfolio •</p>
+  </footer>
+
+</body>
+</html>
